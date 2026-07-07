@@ -1,0 +1,22 @@
+index.html
+  s_73abee4b7536f5::t_c5692307cdbefd 6
+src/App.tsx
+  s_73abee4b7536f5::t_ac5bc15fd80e33 485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "c391d18c6506570e5f5eee18580b712c3f0e08fb",
+  "prompts": {},
+  "logical_commit_id": "c391d18c6506570e5f5eee18580b712c3f0e08fb",
+  "sessions": {
+    "s_73abee4b7536f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f3b80-8630-7783-a188-2e374b9b209e",
+        "model": "gpt-5.5"
+      },
+      "human_author": "masongzhi <angel001ma@gmail.com>"
+    }
+  }
+}
