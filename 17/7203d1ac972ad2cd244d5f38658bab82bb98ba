@@ -1,0 +1,24 @@
+README.md
+  s_f1d92f0c20eff5::t_f940eae7557ef8 1-7
+AGENTS.md
+  s_f1d92f0c20eff5::t_a8149fb1c4af85 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "177203d1ac972ad2cd244d5f38658bab82bb98ba",
+  "prompts": {},
+  "logical_commit_id": "177203d1ac972ad2cd244d5f38658bab82bb98ba",
+  "sessions": {
+    "s_f1d92f0c20eff5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f92eb-8cb0-77a3-b4ff-3d87c30c046e",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "masongzhi <angel001ma@gmail.com>",
+      "total_additions": 19,
+      "total_deletions": 4
+    }
+  }
+}
